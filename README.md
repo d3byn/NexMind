@@ -286,7 +286,7 @@ erDiagram
  
 ```bash
 # 1. Clone and install
-git clone <your-repo-url>
+git clone https://github.com/d3byn/NexMind.git
 cd NexMind
 npm install
  
